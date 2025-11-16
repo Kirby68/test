@@ -1,0 +1,446 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "My Doc API",
+        "version": "1.0.0"
+    },
+    "paths": {
+        "/api/": {},
+        "/api/organizations": {
+            "get": {
+                "tags": [
+                    "Get"
+                ],
+                "summary": "Организации",
+                "operationId": "99924a0d63efd89da48260ea6ca4bb9f",
+                "responses": {
+                    "200": {
+                        "description": "Ok",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "name": {
+                                            "type": "string",
+                                            "example": "Some name"
+                                        },
+                                        "building_id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "created_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        },
+                                        "updated_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/organizations/1": {
+            "get": {
+                "tags": [
+                    "Get"
+                ],
+                "summary": "Организация",
+                "operationId": "afba7edeb8008d6cac444312ff04b201",
+                "responses": {
+                    "200": {
+                        "description": "Ok",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "name": {
+                                            "type": "string",
+                                            "example": "Some name"
+                                        },
+                                        "building_id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "created_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        },
+                                        "updated_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/organizations/building/1": {
+            "get": {
+                "tags": [
+                    "Get"
+                ],
+                "summary": "Организация",
+                "operationId": "aed5edae78fc9ec253599e77eeb8c09a",
+                "responses": {
+                    "200": {
+                        "description": "Ok",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "name": {
+                                            "type": "string",
+                                            "example": "Some name"
+                                        },
+                                        "building_id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "created_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        },
+                                        "updated_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/organizations/activity/1": {
+            "get": {
+                "tags": [
+                    "Get"
+                ],
+                "summary": "Организация",
+                "operationId": "bfba86f5722a98fb7730685e9c945327",
+                "responses": {
+                    "200": {
+                        "description": "Ok",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "name": {
+                                            "type": "string",
+                                            "example": "Some name"
+                                        },
+                                        "building_id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "created_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        },
+                                        "updated_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/organizations/search/name": {
+            "get": {
+                "tags": [
+                    "Get"
+                ],
+                "summary": "Организация",
+                "operationId": "081535d5ad0c1775bea83809e55f3d67",
+                "responses": {
+                    "200": {
+                        "description": "Ok",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "name": {
+                                            "type": "string",
+                                            "example": "Some name"
+                                        },
+                                        "building_id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "created_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        },
+                                        "updated_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/organizations/search/activity": {
+            "get": {
+                "tags": [
+                    "Get"
+                ],
+                "summary": "Организация",
+                "operationId": "5032a21128c51e9f2e9e924ac0598b10",
+                "responses": {
+                    "200": {
+                        "description": "Ok",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "name": {
+                                            "type": "string",
+                                            "example": "Some name"
+                                        },
+                                        "building_id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "created_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        },
+                                        "updated_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/organizations/radius": {
+            "get": {
+                "tags": [
+                    "Get"
+                ],
+                "summary": "Организация",
+                "operationId": "f1fba5a4b9628ccab8a3b21b69750955",
+                "responses": {
+                    "200": {
+                        "description": "Ok",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "name": {
+                                            "type": "string",
+                                            "example": "Some name"
+                                        },
+                                        "building_id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "created_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        },
+                                        "updated_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/organizations/rectangle": {
+            "get": {
+                "tags": [
+                    "Get"
+                ],
+                "summary": "Организация",
+                "operationId": "cc961f2696e8275953c002ff1c55e4c3",
+                "responses": {
+                    "200": {
+                        "description": "Ok",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "name": {
+                                            "type": "string",
+                                            "example": "Some name"
+                                        },
+                                        "building_id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "created_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        },
+                                        "updated_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/buildings": {
+            "get": {
+                "tags": [
+                    "Get"
+                ],
+                "summary": "Организация",
+                "operationId": "3b210bb7319c2e9ae7f1f0aeaf63d36f",
+                "responses": {
+                    "200": {
+                        "description": "Ok",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "name": {
+                                            "type": "string",
+                                            "example": "Some name"
+                                        },
+                                        "building_id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "created_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        },
+                                        "updated_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/activities": {
+            "get": {
+                "tags": [
+                    "Get"
+                ],
+                "summary": "Организация",
+                "operationId": "50541f912b780398b3b9f64f5f425889",
+                "responses": {
+                    "200": {
+                        "description": "Ok",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "name": {
+                                            "type": "string",
+                                            "example": "Some name"
+                                        },
+                                        "building_id": {
+                                            "type": "integer",
+                                            "example": "1"
+                                        },
+                                        "created_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        },
+                                        "updated_at": {
+                                            "type": "integer",
+                                            "example": "2025-11-14T18:06:47.000000Z"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "tags": [
+        {
+            "name": "Get",
+            "description": "Get"
+        }
+    ]
+}
